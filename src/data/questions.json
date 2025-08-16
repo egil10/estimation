@@ -1,0 +1,821 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "How many letters are in the English alphabet?",
+      "answer": 26,
+      "category": "General Knowledge",
+      "difficulty": "easy",
+      "explanation": "The English alphabet has 26 letters: A-Z."
+    },
+    {
+      "id": 2,
+      "question": "How many planets are in the Solar System?",
+      "answer": 8,
+      "category": "Science",
+      "difficulty": "easy",
+      "explanation": "There are 8 planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. Pluto was reclassified as a dwarf planet in 2006."
+    },
+    {
+      "id": 3,
+      "question": "How many seconds in an hour?",
+      "answer": 3600,
+      "category": "General Knowledge",
+      "difficulty": "easy",
+      "explanation": "60 minutes × 60 seconds = 3600 seconds in one hour."
+    },
+    {
+      "id": 4,
+      "question": "How many days in a leap year?",
+      "answer": 366,
+      "category": "General Knowledge",
+      "difficulty": "easy",
+      "explanation": "A leap year has 366 days, with February having 29 days instead of 28."
+    },
+    {
+      "id": 5,
+      "question": "How many cards are in a standard deck (without jokers)?",
+      "answer": 52,
+      "category": "General Knowledge",
+      "difficulty": "easy",
+      "explanation": "A standard deck has 52 cards: 4 suits × 13 cards each."
+    },
+    {
+      "id": 6,
+      "question": "In what year did World War II end?",
+      "answer": 1945,
+      "category": "History",
+      "difficulty": "medium",
+      "explanation": "World War II ended in 1945 with the surrender of Germany in May and Japan in September."
+    },
+    {
+      "id": 7,
+      "question": "In what year was the United Nations founded?",
+      "answer": 1945,
+      "category": "History",
+      "difficulty": "medium",
+      "explanation": "The United Nations was founded in 1945, shortly after World War II ended."
+    },
+    {
+      "id": 8,
+      "question": "When did the Berlin Wall fall?",
+      "answer": 1989,
+      "category": "History",
+      "difficulty": "medium",
+      "explanation": "The Berlin Wall fell on November 9, 1989, marking the beginning of the end of the Cold War."
+    },
+    {
+      "id": 9,
+      "question": "When was the U.S. Declaration of Independence signed?",
+      "answer": 1776,
+      "category": "History",
+      "difficulty": "medium",
+      "explanation": "The Declaration of Independence was signed on July 4, 1776, marking the birth of the United States."
+    },
+    {
+      "id": 10,
+      "question": "Year of the first Moon landing?",
+      "answer": 1969,
+      "category": "History",
+      "difficulty": "medium",
+      "explanation": "Neil Armstrong and Buzz Aldrin landed on the Moon on July 20, 1969, during the Apollo 11 mission."
+    },
+    {
+      "id": 11,
+      "question": "Population of the USA (2025)?",
+      "answer": 334000000,
+      "category": "Geography",
+      "difficulty": "medium",
+      "explanation": "The United States has approximately 334 million people as of 2025."
+    },
+    {
+      "id": 12,
+      "question": "Area of Russia in square kilometers?",
+      "answer": 17000000,
+      "category": "Geography",
+      "difficulty": "medium",
+      "explanation": "Russia is the largest country in the world, covering about 17 million square kilometers."
+    },
+    {
+      "id": 13,
+      "question": "Population of Japan (2025)?",
+      "answer": 123000000,
+      "category": "Geography",
+      "difficulty": "medium",
+      "explanation": "Japan has approximately 123 million people as of 2025."
+    },
+    {
+      "id": 14,
+      "question": "Highest mountain in Africa (meters)?",
+      "answer": 5895,
+      "category": "Geography",
+      "difficulty": "medium",
+      "explanation": "Mount Kilimanjaro in Tanzania is Africa's highest peak at 5,895 meters (19,341 feet)."
+    },
+    {
+      "id": 15,
+      "question": "Number of time zones in Russia?",
+      "answer": 11,
+      "category": "Geography",
+      "difficulty": "hard",
+      "explanation": "Russia spans 11 time zones, from UTC+2 to UTC+12, due to its vast east-west extent."
+    },
+    {
+      "id": 16,
+      "question": "Speed of light in km/s?",
+      "answer": 300000,
+      "category": "Science",
+      "difficulty": "medium",
+      "explanation": "The speed of light in a vacuum is approximately 300,000 kilometers per second."
+    },
+    {
+      "id": 17,
+      "question": "Atomic number of carbon?",
+      "answer": 6,
+      "category": "Science",
+      "difficulty": "easy",
+      "explanation": "Carbon has an atomic number of 6, meaning it has 6 protons in its nucleus."
+    },
+    {
+      "id": 18,
+      "question": "Number of protons in uranium?",
+      "answer": 92,
+      "category": "Science",
+      "difficulty": "hard",
+      "explanation": "Uranium has 92 protons, making it the heaviest naturally occurring element."
+    },
+    {
+      "id": 19,
+      "question": "Normal human body temperature in Celsius?",
+      "answer": 37,
+      "category": "Science",
+      "difficulty": "easy",
+      "explanation": "Normal human body temperature is approximately 37°C (98.6°F)."
+    },
+    {
+      "id": 20,
+      "question": "Boiling point of water (°C)?",
+      "answer": 100,
+      "category": "Science",
+      "difficulty": "easy",
+      "explanation": "Water boils at 100°C (212°F) at sea level under normal atmospheric pressure."
+    },
+    {
+      "id": 21,
+      "question": "Number of players on a soccer team?",
+      "answer": 11,
+      "category": "Sports",
+      "difficulty": "easy",
+      "explanation": "A soccer team has 11 players on the field at any time, including the goalkeeper."
+    },
+    {
+      "id": 22,
+      "question": "Number of Olympic rings?",
+      "answer": 5,
+      "category": "Sports",
+      "difficulty": "easy",
+      "explanation": "The Olympic flag has 5 interlocking rings representing the 5 continents."
+    },
+    {
+      "id": 23,
+      "question": "NBA shot clock in seconds?",
+      "answer": 24,
+      "category": "Sports",
+      "difficulty": "medium",
+      "explanation": "The NBA shot clock gives teams 24 seconds to attempt a shot."
+    },
+    {
+      "id": 24,
+      "question": "Year of the first modern Olympics?",
+      "answer": 1896,
+      "category": "Sports",
+      "difficulty": "hard",
+      "explanation": "The first modern Olympic Games were held in Athens, Greece in 1896."
+    },
+    {
+      "id": 25,
+      "question": "Length of a marathon in km?",
+      "answer": 42.195,
+      "category": "Sports",
+      "difficulty": "medium",
+      "explanation": "A marathon is exactly 42.195 kilometers (26.2 miles)."
+    },
+    {
+      "id": 26,
+      "question": "Year the first Harry Potter book was published?",
+      "answer": 1997,
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "explanation": "Harry Potter and the Philosopher's Stone was published in 1997 by J.K. Rowling."
+    },
+    {
+      "id": 27,
+      "question": "Number of seasons of Friends?",
+      "answer": 10,
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "explanation": "The TV show Friends ran for 10 seasons from 1994 to 2004."
+    },
+    {
+      "id": 28,
+      "question": "Number of Academy Awards ('Oscars') categories?",
+      "answer": 23,
+      "category": "Pop Culture",
+      "difficulty": "hard",
+      "explanation": "There are 23 categories at the Academy Awards, including Best Picture, Best Actor, etc."
+    },
+    {
+      "id": 29,
+      "question": "Beatles members count?",
+      "answer": 4,
+      "category": "Pop Culture",
+      "difficulty": "easy",
+      "explanation": "The Beatles had 4 members: John Lennon, Paul McCartney, George Harrison, and Ringo Starr."
+    },
+    {
+      "id": 30,
+      "question": "Year Netflix was founded?",
+      "answer": 1997,
+      "category": "Technology",
+      "difficulty": "medium",
+      "explanation": "Netflix was founded in 1997 as a DVD rental service, before becoming a streaming platform."
+    },
+    {
+      "id": 31,
+      "question": "Average lifespan of an elephant (years)?",
+      "answer": 65,
+      "category": "Animals",
+      "difficulty": "medium",
+      "explanation": "Elephants typically live 60-70 years in the wild, with some reaching 80+ years in captivity."
+    },
+    {
+      "id": 32,
+      "question": "Number of legs on a crab?",
+      "answer": 10,
+      "category": "Animals",
+      "difficulty": "medium",
+      "explanation": "Crabs have 10 legs total: 8 walking legs and 2 claws (chelipeds)."
+    },
+    {
+      "id": 33,
+      "question": "Average speed of a cheetah (km/h)?",
+      "answer": 110,
+      "category": "Animals",
+      "difficulty": "medium",
+      "explanation": "Cheetahs can reach speeds of 100-120 km/h (60-75 mph) in short bursts."
+    },
+    {
+      "id": 34,
+      "question": "Gestation period of a human (days)?",
+      "answer": 280,
+      "category": "Science",
+      "difficulty": "medium",
+      "explanation": "Human pregnancy typically lasts about 280 days (40 weeks) from conception to birth."
+    },
+    {
+      "id": 35,
+      "question": "Number of bones in a shark skeleton?",
+      "answer": 0,
+      "category": "Animals",
+      "difficulty": "hard",
+      "explanation": "Sharks have no bones! Their skeleton is made entirely of cartilage."
+    },
+    {
+      "id": 36,
+      "question": "Year the iPhone was first released?",
+      "answer": 2007,
+      "category": "Technology",
+      "difficulty": "medium",
+      "explanation": "Steve Jobs unveiled the first iPhone in 2007, revolutionizing the smartphone industry."
+    },
+    {
+      "id": 37,
+      "question": "Number of bits in a byte?",
+      "answer": 8,
+      "category": "Technology",
+      "difficulty": "easy",
+      "explanation": "A byte consists of 8 bits, which is the basic unit of digital information."
+    },
+    {
+      "id": 38,
+      "question": "Number of transistors in Intel's 4004 CPU?",
+      "answer": 2300,
+      "category": "Technology",
+      "difficulty": "hard",
+      "explanation": "Intel's 4004, the first commercial microprocessor (1971), had about 2,300 transistors."
+    },
+    {
+      "id": 39,
+      "question": "Year the World Wide Web was invented?",
+      "answer": 1989,
+      "category": "Technology",
+      "difficulty": "medium",
+      "explanation": "Tim Berners-Lee invented the World Wide Web in 1989 while working at CERN."
+    },
+    {
+      "id": 40,
+      "question": "Distance Earth–Mars (average km)?",
+      "answer": 225000000,
+      "category": "Science",
+      "difficulty": "hard",
+      "explanation": "The average distance between Earth and Mars is about 225 million kilometers."
+    },
+    {
+      "id": 41,
+      "question": "Number of calories in a Big Mac?",
+      "answer": 550,
+      "category": "Food & Drink",
+      "difficulty": "medium",
+      "explanation": "A Big Mac contains approximately 550 calories."
+    },
+    {
+      "id": 42,
+      "question": "Number of Michelin 3-star restaurants worldwide?",
+      "answer": 140,
+      "category": "Food & Drink",
+      "difficulty": "hard",
+      "explanation": "There are approximately 140 restaurants worldwide with 3 Michelin stars."
+    },
+    {
+      "id": 43,
+      "question": "Liters in a standard wine bottle?",
+      "answer": 0.75,
+      "category": "Food & Drink",
+      "difficulty": "medium",
+      "explanation": "A standard wine bottle contains 0.75 liters (750 ml)."
+    },
+    {
+      "id": 44,
+      "question": "Cups of coffee consumed daily worldwide (billions)?",
+      "answer": 2.25,
+      "category": "Food & Drink",
+      "difficulty": "hard",
+      "explanation": "Approximately 2.25 billion cups of coffee are consumed worldwide each day."
+    },
+    {
+      "id": 45,
+      "question": "Year Coca-Cola was first sold?",
+      "answer": 1886,
+      "category": "Food & Drink",
+      "difficulty": "hard",
+      "explanation": "Coca-Cola was first sold in 1886 by John Pemberton in Atlanta, Georgia."
+    },
+    {
+      "id": 46,
+      "question": "Number of squares on a Rubik's Cube (stickers)?",
+      "answer": 54,
+      "category": "Random Fun",
+      "difficulty": "medium",
+      "explanation": "A Rubik's Cube has 54 colored stickers: 6 faces × 9 squares each."
+    },
+    {
+      "id": 47,
+      "question": "Number of episodes in The Simpsons (2025)?",
+      "answer": 770,
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "explanation": "The Simpsons has over 770 episodes as of 2025, making it the longest-running scripted TV series."
+    },
+    {
+      "id": 48,
+      "question": "Number of Pokémon in the original series?",
+      "answer": 151,
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "explanation": "The original Pokémon series featured 151 Pokémon, from Bulbasaur to Mew."
+    },
+    {
+      "id": 49,
+      "question": "Age of the oldest recorded human?",
+      "answer": 122,
+      "category": "Science",
+      "difficulty": "hard",
+      "explanation": "Jeanne Calment lived to be 122 years and 164 days old, the oldest verified human ever."
+    },
+    {
+      "id": 50,
+      "question": "Number of letters in the Norwegian alphabet?",
+      "answer": 29,
+      "category": "General Knowledge",
+      "difficulty": "hard",
+      "explanation": "The Norwegian alphabet has 29 letters, including the special characters æ, ø, and å."
+    },
+    {
+      "id": 51,
+      "question": "How many minutes in a day?",
+      "answer": 1440,
+      "category": "General Knowledge",
+      "difficulty": "easy",
+      "explanation": "24 hours × 60 minutes = 1440 minutes in a day."
+    },
+    {
+      "id": 52,
+      "question": "Distance Earth–Sun (km)?",
+      "answer": 150000000,
+      "category": "Science",
+      "difficulty": "medium",
+      "explanation": "The average distance from Earth to the Sun is about 150 million kilometers (93 million miles)."
+    },
+    {
+      "id": 53,
+      "question": "Number of moons orbiting Jupiter?",
+      "answer": 92,
+      "category": "Science",
+      "difficulty": "hard",
+      "explanation": "Jupiter has 92 confirmed moons, making it the planet with the most moons in our solar system."
+    },
+    {
+      "id": 54,
+      "question": "Age of the universe (years)?",
+      "answer": 13800000000,
+      "category": "Science",
+      "difficulty": "hard",
+      "explanation": "The universe is approximately 13.8 billion years old, based on cosmic microwave background measurements."
+    },
+    {
+      "id": 55,
+      "question": "Volume of water in the Pacific Ocean (km³)?",
+      "answer": 710000000,
+      "category": "Geography",
+      "difficulty": "hard",
+      "explanation": "The Pacific Ocean contains approximately 710 million cubic kilometers of water."
+    },
+    {
+      "id": 56,
+      "question": "Population of Africa (2025)?",
+      "answer": 1500000000,
+      "category": "Geography",
+      "difficulty": "medium",
+      "explanation": "Africa has approximately 1.5 billion people as of 2025."
+    },
+    {
+      "id": 57,
+      "question": "Population of India (2025)?",
+      "answer": 1430000000,
+      "category": "Geography",
+      "difficulty": "medium",
+      "explanation": "India has approximately 1.43 billion people as of 2025."
+    },
+    {
+      "id": 58,
+      "question": "Year Norway became independent from Sweden?",
+      "answer": 1905,
+      "category": "History",
+      "difficulty": "hard",
+      "explanation": "Norway gained independence from Sweden in 1905, ending the union that began in 1814."
+    },
+    {
+      "id": 59,
+      "question": "Length of Great Wall of China (km)?",
+      "answer": 21000,
+      "category": "Geography",
+      "difficulty": "medium",
+      "explanation": "The Great Wall of China stretches approximately 21,000 kilometers (13,000 miles)."
+    },
+    {
+      "id": 60,
+      "question": "Depth of Mariana Trench (m)?",
+      "answer": 11000,
+      "category": "Geography",
+      "difficulty": "hard",
+      "explanation": "The Mariana Trench reaches depths of about 11,000 meters (36,000 feet)."
+    },
+    {
+      "id": 61,
+      "question": "Number of elements in the periodic table?",
+      "answer": 118,
+      "category": "Science",
+      "difficulty": "medium",
+      "explanation": "There are 118 elements in the periodic table, from hydrogen (1) to oganesson (118)."
+    },
+    {
+      "id": 62,
+      "question": "Number of stars on the US flag?",
+      "answer": 50,
+      "category": "General Knowledge",
+      "difficulty": "easy",
+      "explanation": "The US flag has 50 stars, representing the 50 states."
+    },
+    {
+      "id": 63,
+      "question": "Number of U.S. states?",
+      "answer": 50,
+      "category": "Geography",
+      "difficulty": "easy",
+      "explanation": "The United States has 50 states, plus Washington D.C. and territories."
+    },
+    {
+      "id": 64,
+      "question": "Height of Eiffel Tower (m)?",
+      "answer": 330,
+      "category": "Geography",
+      "difficulty": "medium",
+      "explanation": "The Eiffel Tower stands 330 meters (1,083 feet) tall."
+    },
+    {
+      "id": 65,
+      "question": "Year Facebook was founded?",
+      "answer": 2004,
+      "category": "Technology",
+      "difficulty": "medium",
+      "explanation": "Facebook was founded by Mark Zuckerberg in 2004 while he was a student at Harvard."
+    },
+    {
+      "id": 66,
+      "question": "How many Harry Potter movies?",
+      "answer": 8,
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "explanation": "There are 8 Harry Potter movies, with the final book split into two parts."
+    },
+    {
+      "id": 67,
+      "question": "How many Nobel Prizes are awarded yearly?",
+      "answer": 6,
+      "category": "General Knowledge",
+      "difficulty": "medium",
+      "explanation": "6 Nobel Prizes are awarded each year: Physics, Chemistry, Medicine, Literature, Peace, and Economics."
+    },
+    {
+      "id": 68,
+      "question": "Number of stripes on the US flag?",
+      "answer": 13,
+      "category": "General Knowledge",
+      "difficulty": "easy",
+      "explanation": "The US flag has 13 stripes, representing the original 13 colonies."
+    },
+    {
+      "id": 69,
+      "question": "Year Tesla Motors was founded?",
+      "answer": 2003,
+      "category": "Technology",
+      "difficulty": "medium",
+      "explanation": "Tesla Motors was founded in 2003 by Martin Eberhard and Marc Tarpenning."
+    },
+    {
+      "id": 70,
+      "question": "Number of km in a mile?",
+      "answer": 1.609,
+      "category": "General Knowledge",
+      "difficulty": "medium",
+      "explanation": "1 mile equals approximately 1.609 kilometers."
+    },
+    {
+      "id": 71,
+      "question": "Number of km² in Norway?",
+      "answer": 385000,
+      "category": "Geography",
+      "difficulty": "hard",
+      "explanation": "Norway covers approximately 385,000 square kilometers."
+    },
+    {
+      "id": 72,
+      "question": "Number of countries in Africa?",
+      "answer": 54,
+      "category": "Geography",
+      "difficulty": "medium",
+      "explanation": "Africa has 54 recognized sovereign countries."
+    },
+    {
+      "id": 73,
+      "question": "Number of hearts an octopus has?",
+      "answer": 3,
+      "category": "Animals",
+      "difficulty": "hard",
+      "explanation": "Octopuses have 3 hearts: 2 pump blood to the gills, 1 pumps blood to the rest of the body."
+    },
+    {
+      "id": 74,
+      "question": "Average human blood volume (liters)?",
+      "answer": 5,
+      "category": "Science",
+      "difficulty": "medium",
+      "explanation": "The average adult human has about 5 liters of blood."
+    },
+    {
+      "id": 75,
+      "question": "Age of the Earth (years)?",
+      "answer": 4500000000,
+      "category": "Science",
+      "difficulty": "hard",
+      "explanation": "The Earth is approximately 4.5 billion years old."
+    },
+    {
+      "id": 76,
+      "question": "Distance around the Earth's equator (km)?",
+      "answer": 40075,
+      "category": "Geography",
+      "difficulty": "medium",
+      "explanation": "The Earth's equator is approximately 40,075 kilometers (24,901 miles) long."
+    },
+    {
+      "id": 77,
+      "question": "Average lifespan of a cat (years)?",
+      "answer": 15,
+      "category": "Animals",
+      "difficulty": "medium",
+      "explanation": "Domestic cats typically live 12-18 years, with an average of about 15 years."
+    },
+    {
+      "id": 78,
+      "question": "Calories in a slice of pizza (average)?",
+      "answer": 285,
+      "category": "Food & Drink",
+      "difficulty": "medium",
+      "explanation": "An average slice of pizza contains approximately 285 calories."
+    },
+    {
+      "id": 79,
+      "question": "Number of meters in a kilometer?",
+      "answer": 1000,
+      "category": "General Knowledge",
+      "difficulty": "easy",
+      "explanation": "1 kilometer equals 1,000 meters."
+    },
+    {
+      "id": 80,
+      "question": "Number of letters in Chinese characters (approx common use)?",
+      "answer": 3500,
+      "category": "General Knowledge",
+      "difficulty": "hard",
+      "explanation": "There are approximately 3,500 commonly used Chinese characters."
+    },
+    {
+      "id": 81,
+      "question": "World's longest river (Nile, km)?",
+      "answer": 6650,
+      "category": "Geography",
+      "difficulty": "medium",
+      "explanation": "The Nile River is approximately 6,650 kilometers (4,130 miles) long."
+    },
+    {
+      "id": 82,
+      "question": "Year Google was founded?",
+      "answer": 1998,
+      "category": "Technology",
+      "difficulty": "medium",
+      "explanation": "Google was founded in 1998 by Larry Page and Sergey Brin."
+    },
+    {
+      "id": 83,
+      "question": "Number of Oscars won by Titanic?",
+      "answer": 11,
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "explanation": "Titanic won 11 Academy Awards, including Best Picture and Best Director."
+    },
+    {
+      "id": 84,
+      "question": "Number of Star Wars movies (main saga)?",
+      "answer": 9,
+      "category": "Pop Culture",
+      "difficulty": "medium",
+      "explanation": "The main Star Wars saga consists of 9 films: Episodes I-IX."
+    },
+    {
+      "id": 85,
+      "question": "Average age of first-time mothers worldwide?",
+      "answer": 28,
+      "category": "Science",
+      "difficulty": "hard",
+      "explanation": "The average age of first-time mothers worldwide is approximately 28 years."
+    },
+    {
+      "id": 86,
+      "question": "World's tallest building (Burj Khalifa, m)?",
+      "answer": 828,
+      "category": "Geography",
+      "difficulty": "medium",
+      "explanation": "The Burj Khalifa in Dubai stands 828 meters (2,717 feet) tall."
+    },
+    {
+      "id": 87,
+      "question": "Number of squares on a Monopoly board?",
+      "answer": 40,
+      "category": "Random Fun",
+      "difficulty": "medium",
+      "explanation": "A standard Monopoly board has 40 squares, including properties, utilities, and special spaces."
+    },
+    {
+      "id": 88,
+      "question": "Population of Brazil (2025)?",
+      "answer": 214000000,
+      "category": "Geography",
+      "difficulty": "medium",
+      "explanation": "Brazil has approximately 214 million people as of 2025."
+    },
+    {
+      "id": 89,
+      "question": "Number of major organs in the human body?",
+      "answer": 78,
+      "category": "Science",
+      "difficulty": "hard",
+      "explanation": "The human body has approximately 78 major organs, though this can vary by definition."
+    },
+    {
+      "id": 90,
+      "question": "Number of kilometers in a marathon?",
+      "answer": 42.195,
+      "category": "Sports",
+      "difficulty": "medium",
+      "explanation": "A marathon is exactly 42.195 kilometers (26.2 miles)."
+    },
+    {
+      "id": 91,
+      "question": "How many hours in a year (non-leap)?",
+      "answer": 8760,
+      "category": "General Knowledge",
+      "difficulty": "medium",
+      "explanation": "365 days × 24 hours = 8,760 hours in a non-leap year."
+    },
+    {
+      "id": 92,
+      "question": "First year Bitcoin was launched?",
+      "answer": 2009,
+      "category": "Technology",
+      "difficulty": "medium",
+      "explanation": "Bitcoin was launched in 2009 by the pseudonymous Satoshi Nakamoto."
+    },
+    {
+      "id": 93,
+      "question": "Number of chapters in the Bible?",
+      "answer": 1189,
+      "category": "General Knowledge",
+      "difficulty": "hard",
+      "explanation": "The Bible contains approximately 1,189 chapters across its 66 books."
+    },
+    {
+      "id": 94,
+      "question": "Year Shakespeare was born?",
+      "answer": 1564,
+      "category": "History",
+      "difficulty": "hard",
+      "explanation": "William Shakespeare was born in 1564 in Stratford-upon-Avon, England."
+    },
+    {
+      "id": 95,
+      "question": "Number of letters in the Greek alphabet?",
+      "answer": 24,
+      "category": "General Knowledge",
+      "difficulty": "medium",
+      "explanation": "The Greek alphabet has 24 letters, from Alpha to Omega."
+    },
+    {
+      "id": 96,
+      "question": "Average walking speed (km/h)?",
+      "answer": 5,
+      "category": "Science",
+      "difficulty": "medium",
+      "explanation": "The average human walking speed is approximately 5 kilometers per hour."
+    },
+    {
+      "id": 97,
+      "question": "How many holes on a golf course?",
+      "answer": 18,
+      "category": "Sports",
+      "difficulty": "easy",
+      "explanation": "A standard golf course has 18 holes."
+    },
+    {
+      "id": 98,
+      "question": "Year Nintendo was founded?",
+      "answer": 1889,
+      "category": "Technology",
+      "difficulty": "hard",
+      "explanation": "Nintendo was founded in 1889, originally as a playing card company."
+    },
+    {
+      "id": 99,
+      "question": "World's deepest lake (Baikal, m)?",
+      "answer": 1642,
+      "category": "Geography",
+      "difficulty": "hard",
+      "explanation": "Lake Baikal in Russia is the world's deepest lake at 1,642 meters (5,387 feet)."
+    },
+    {
+      "id": 100,
+      "question": "Number of Olympic sports in Paris 2024?",
+      "answer": 32,
+      "category": "Sports",
+      "difficulty": "medium",
+      "explanation": "The 2024 Paris Olympics featured 32 sports across 329 events."
+    }
+  ],
+  "categories": [
+    "General Knowledge",
+    "History", 
+    "Geography",
+    "Science",
+    "Sports",
+    "Pop Culture",
+    "Animals",
+    "Technology",
+    "Food & Drink",
+    "Random Fun"
+  ],
+  "difficulties": [
+    "easy",
+    "medium", 
+    "hard"
+  ]
+}
