@@ -1,31 +1,31 @@
-import { createContext, useContext, useState, useEffect } from 'react'
+import { createContext, useContext, useState, useEffect, useCallback, useMemo } from 'react'
 
 const ThemeContext = createContext()
+const STORAGE_KEY = 'estimathon-theme'
+
+function getInitialTheme() {
+  try {
+    const saved = localStorage.getItem(STORAGE_KEY)
+    if (saved !== null) return JSON.parse(saved)
+    return window.matchMedia('(prefers-color-scheme: dark)').matches
+  } catch {
+    return false
+  }
+}
 
 export function ThemeProvider({ children }) {
-  const [isDarkMode, setIsDarkMode] = useState(() => {
-    const saved = localStorage.getItem('estimathon-theme')
-    return saved ? JSON.parse(saved) : false
-  })
+  const [isDarkMode, setIsDarkMode] = useState(getInitialTheme)
 
   useEffect(() => {
-    localStorage.setItem('estimathon-theme', JSON.stringify(isDarkMode))
-    if (isDarkMode) {
-      document.documentElement.classList.add('dark')
-    } else {
-      document.documentElement.classList.remove('dark')
-    }
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(isDarkMode))
+    document.documentElement.classList.toggle('dark', isDarkMode)
   }, [isDarkMode])
 
-  const toggleTheme = () => {
-    setIsDarkMode(!isDarkMode)
-  }
+  const toggleTheme = useCallback(() => setIsDarkMode((prev) => !prev), [])
 
-  return (
-    <ThemeContext.Provider value={{ isDarkMode, toggleTheme }}>
-      {children}
-    </ThemeContext.Provider>
-  )
+  const value = useMemo(() => ({ isDarkMode, toggleTheme }), [isDarkMode, toggleTheme])
+
+  return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>
 }
 
 export function useTheme() {
